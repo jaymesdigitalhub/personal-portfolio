@@ -1,6 +1,6 @@
 # Jaymes | Personal Portfolio
-
-<p align="center">
+#### Development in Progess
+<!-- <p align="center">
   <a href="https://jaymesdigital.com.ng">
     <strong>VISIT LIVE WEBSITE ↗</strong>
   </a>
@@ -112,3 +112,4 @@ The website will continue evolving as I learn, build new projects, and improve m
   <br><br>
   <a href="https://jaymesdigital.com.ng">jaymesdigital.com.ng</a>
 </p>
+-->
